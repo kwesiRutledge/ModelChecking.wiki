@@ -14,3 +14,25 @@ type TransitionSystem struct {
 	L          map[TransitionSystemState][]AtomicProposition
 }
 ```
+
+Rather than worry about creating one of these from scratch there are several built-in functions which can be used to get one that you can play with.
+
+We can easily construct the Beverage Vending Machine Transition System using the built-in function `GetBeverageVendingMachineTS()`:
+
+```
+package main
+
+import (
+	"fmt"
+	mc "github.com/kwesiRutledge/ModelChecking"
+)
+
+func main() {	
+	vm := mc.GetBeverageVendingMachineTS()
+	
+	payState := vm.S[0]
+	fmt.Println(payState.Name)
+}
+```
+
+As is shown in the example program, you can extract states by indexing from the slice S in the transition system state space (e.g. `stateI := vm.S[i]`) and each state has a name.
