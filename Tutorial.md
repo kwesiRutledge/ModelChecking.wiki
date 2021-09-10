@@ -1,4 +1,4 @@
-This is an (in progress) tutorial for the library. It will hopefully include small examples that have been tested in [Go's playground](play.golang.org) and can easily be replicated.
+This is an (in progress) tutorial for the library. It will hopefully include small examples that have been tested in [Go's playground](https://play.golang.org) and can easily be replicated.
 
 # Transition Systems
 
